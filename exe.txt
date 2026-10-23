@@ -1,0 +1,4 @@
+pyinstaller pincode_finder.py
+
+
+pyinstaller --noconsole --onefile --clean  pincode_finder.py
